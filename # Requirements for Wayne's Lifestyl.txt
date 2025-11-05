@@ -1,0 +1,5 @@
+# Requirements for Wayne's Lifestyle Tracker
+# No external libraries are needed.
+# This project runs on standard Python 3.
+
+python>=3.8

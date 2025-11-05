@@ -1,0 +1,48 @@
+# main.py
+"""
+Wayne's Lifestyle Tracker
+-------------------------
+This script provides a simple overview of Wayne's daily lifestyle habits,
+including his morning routine, work schedule, hobbies, and goals.
+
+Author: [Your Name]
+Date: 2025-11-05
+"""
+
+class Wayne:
+    def __init__(self, name: str, age: int, occupation: str):
+        self.name = name
+        self.age = age
+        self.occupation = occupation
+        self.habits = {
+            "morning_routine": ["wake up at 6:00 AM", "jog for 30 minutes", "have a healthy breakfast"],
+            "work_schedule": ["check emails", "attend meetings", "work on projects", "take short breaks"],
+            "hobbies": ["reading", "cycling", "playing guitar"],
+            "evening_routine": ["have dinner", "relax with family", "sleep by 10:30 PM"]
+        }
+        self.goals = ["stay fit", "learn new skills", "maintain work-life balance"]
+
+    def show_daily_routine(self):
+        print(f"🌞 {self.name}'s Daily Routine:")
+        for part, activities in self.habits.items():
+            print(f"\n{part.replace('_', ' ').title()}:")
+            for activity in activities:
+                print(f" - {activity}")
+
+    def show_goals(self):
+        print(f"\n🎯 {self.name}'s Life Goals:")
+        for goal in self.goals:
+            print(f" - {goal}")
+
+    def describe(self):
+        print(f"👤 Meet {self.name}, a {self.age}-year-old {self.occupation}.")
+        print("He believes in living a balanced and productive life.")
+
+def main():
+    wayne = Wayne("Wayne", 29, "Software Developer")
+    wayne.describe()
+    wayne.show_daily_routine()
+    wayne.show_goals()
+
+if __name__ == "__main__":
+    main()

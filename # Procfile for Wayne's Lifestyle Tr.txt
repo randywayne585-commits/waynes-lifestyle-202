@@ -1,0 +1,3 @@
+# Procfile for Wayne's Lifestyle Tracker
+
+web: python main.py
